@@ -1,0 +1,10 @@
+Ticket ID: 1006
+Date: 2026-12-20
+Channel: Email
+Priority: Medium
+Status: Open
+
+Customer: Pieter S.
+Order Number: ORD-88990
+Issue: The laptop stand I received has a broken hinge. I need a replacement.
+Requested Action: Arrange replacement under warranty.
