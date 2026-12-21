@@ -1,0 +1,10 @@
+Ticket ID: 1003
+Date: 2026-12-17
+Channel: Email
+Priority: Low
+Status: Resolved
+
+Customer: Lerato P.
+Order Number: ORD-87654
+Issue: How do I apply the 10% first-order discount code? It says the code is invalid at checkout.
+Resolution: Code was case-sensitive. Customer used the correct uppercase code and order was placed successfully.
