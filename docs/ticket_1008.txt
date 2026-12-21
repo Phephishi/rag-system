@@ -1,0 +1,10 @@
+Ticket ID: 1008
+Date: 2026-12-21
+Channel: Email
+Priority: High
+Status: Open
+
+Customer: David M.
+Order Number: ORD-93456
+Issue: I was charged twice for the same order. Please refund the duplicate payment.
+Requested Action: Investigate double charge and process refund.
