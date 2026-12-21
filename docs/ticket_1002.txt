@@ -1,0 +1,10 @@
+Ticket ID: 1002
+Date: 2026-12-16
+Channel: Chat
+Priority: High
+Status: Open
+
+Customer: Thabo K.
+Order Number: ORD-90112
+Issue: The Bluetooth headphones I received are the wrong colour. I ordered black but got white.
+Requested Action: Arrange exchange or refund.
