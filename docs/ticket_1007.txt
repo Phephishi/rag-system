@@ -1,0 +1,10 @@
+Ticket ID: 1007
+Date: 2026-12-20
+Channel: Chat
+Priority: Low
+Status: Open
+
+Customer: Nomsa D.
+Order Number: None
+Issue: Do you ship to Rustenburg and how long does standard delivery take?
+Requested Action: Provide shipping information for North West province.
