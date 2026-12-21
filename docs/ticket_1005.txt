@@ -1,0 +1,10 @@
+Ticket ID: 1005
+Date: 2026-12-19
+Channel: Chat
+Priority: High
+Status: Open
+
+Customer: Aisha R.
+Order Number: ORD-92217
+Issue: Payment was deducted from my card but I did not receive an order confirmation email. Did the order go through?
+Requested Action: Check payment status and resend confirmation or process refund.
