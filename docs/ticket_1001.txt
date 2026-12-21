@@ -1,0 +1,10 @@
+Ticket ID: 1001
+Date: 2026-12-15
+Channel: Email
+Priority: Medium
+Status: Open
+
+Customer: Sarah M.
+Order Number: ORD-88421
+Issue: I ordered a wireless keyboard three days ago but the tracking number still shows "label created". Has the item been shipped?
+Requested Action: Provide updated shipping status or estimated delivery date.
