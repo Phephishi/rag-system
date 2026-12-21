@@ -1,0 +1,10 @@
+Ticket ID: 1004
+Date: 2026-12-18
+Channel: Phone
+Priority: Medium
+Status: Open
+
+Customer: Johan V.
+Order Number: ORD-91003
+Issue: I want to return a pair of running shoes. They are too small. What is the return window and who pays for shipping?
+Requested Action: Explain return policy and provide return label if eligible.
